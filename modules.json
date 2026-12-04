@@ -77,7 +77,8 @@
         "vurguBg": "var(--mx-site-primary, #2563eb)",
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
         "logoH": "44px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)"
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "logoimg": ""
       },
       "version": "1.0.0",
       "icon": "swipe",
@@ -2005,7 +2006,7 @@
       "category": "contact",
       "id": "k9ct01",
       "desing": {
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "name": {
           "tr": "Bize ulaşın",
           "en": "Contact us",
@@ -3744,7 +3745,7 @@
       "name": "Değer Alt Çizgi — ikonsuz büyük başlıklar, akan alt çizgi",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -3862,7 +3863,7 @@
       "name": "Değer Alt Çizgi — ikonsuz büyük başlıklar, akan alt çizgi",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -4006,8 +4007,8 @@
       "name": "Zaman Dev Yıl — filigran yıllı tam genişlik satırlar",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-text, #111318)",
-        "accent": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 55%, var(--mx-site-bg, #ffffff))",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "accent": "var(--mx-site-primary, #2563eb)",
         "cardbg": "var(--mx-site-surface, #ffffff)",
         "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "accentText": "var(--mx-site-text, #111318)",
@@ -4163,7 +4164,7 @@
       "local": "body",
       "desing": {
         "img": "lojistik-depo.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "name": {
           "tr": "Anadolu Hat Lojistik",
           "en": "Anadolu Hat Logistics",
@@ -4886,6 +4887,30 @@
           "tr": "Randevu talebi\nTarih: {date}\nSaat: {time}\nHizmet: {service}\nAd: {name}\nTelefon: {phone}\nNot: {note}",
           "en": "Booking request\nDate: {date}\nTime: {time}\nService: {service}\nName: {name}\nPhone: {phone}\nNote: {note}",
           "ar": "طلب حجز\nالتاريخ: {date}\nالوقت: {time}\nالخدمة: {service}\nالاسم: {name}\nالهاتف: {phone}\nملاحظة: {note}"
+        },
+        "mode": "randevu",
+        "demo": true,
+        "badge": {
+          "tr": "Teklif",
+          "en": "Quote",
+          "ar": "عرض سعر"
+        },
+        "location": {
+          "tr": "Organize Sanayi Bölgesi 3. Cd. No: 14, Şehitkamil, Gaziantep (kurgusal adres)",
+          "en": "14 3rd Street, Organised Industrial Zone, Sehitkamil, Gaziantep (fictional address)",
+          "ar": "المنطقة الصناعية المنظمة، الشارع الثالث رقم 14، شهيد كامل، غازي عنتاب (عنوان افتراضي)"
+        },
+        "closed": [
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "kvkk": {
+          "text": {
+            "tr": "Kişisel verilerimin bu talebin oluşturulması amacıyla işlenmesine ilişkin aydınlatma metnini okudum, anladım.",
+            "en": "I have read and understood the privacy notice on how my personal data is processed to create this request.",
+            "ar": "لقد قرأت إشعار الخصوصية المتعلق بمعالجة بياناتي الشخصية لإنشاء هذا الطلب وفهمته."
+          },
+          "href": "kisiselveriler"
         }
       },
       "id": "z9v8yj",
@@ -4903,7 +4928,7 @@
       "name": "Sayfa Bölünmüş — renkli yapışkan başlık paneli + içerik",
       "desing": {
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "height": "200",
         "opacity": "0.5",
         "font-size": "32",
